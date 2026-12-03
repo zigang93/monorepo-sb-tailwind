@@ -23,8 +23,8 @@ const nextConfig = {
     'api.ts',
   ],
   output: 'standalone',
+  outputFileTracingRoot: path.join(__dirname, '../../'),
   experimental: {
-    outputFileTracingRoot: path.join(__dirname, '../../'),
     optimizePackageImports: [
       'ui',
     ],
